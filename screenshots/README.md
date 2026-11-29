@@ -9,6 +9,6 @@
 | [screenshot-bar.png](screenshot-bar.png) | Unified screenshot/recording bar (no camera icon) plus the separate recording HUD shown during recording. |
 | [editor.png](editor.png) | Screenshot editor with shapes, text, numbers, mosaic, and the annotation toolbar. |
 | [settings.png](settings.png) | Settings → General → Appearance and behavior, including screenshot-bar visibility. |
-| [about.png](about.png) | Settings → About, with the version and the GitHub project link. |
+| [about.png](about.png) | Settings → About, with the version and details. |
 
 The screenshots use the Simplified Chinese interface. The recording HUD includes a sample timer and volume level to illustrate the visual state. The UI supports English, Simplified Chinese, Japanese, Korean, German, French, and Spanish.
