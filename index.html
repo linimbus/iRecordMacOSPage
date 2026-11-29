@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>iRecord — macOS 原生录屏与截图编辑工具</title>
+  <meta name="description" content="iRecord 是一款轻量的 macOS 原生录屏与截图编辑工具：全屏/窗口/区域录制、系统音频与麦克风、滚动截屏、形状/文字/马赛克/OCR 编辑、无头 CLI。">
+  <meta name="theme-color" content="#0b0d12">
+  <meta property="og:title" content="iRecord — macOS 原生录屏与截图编辑工具">
+  <meta property="og:description" content="录制、截图、滚动截屏、编辑与 OCR，一个轻量的 macOS 原生工具。">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://linimbus.github.io/iRecordMacOS/">
+  <meta property="og:image" content="https://linimbus.github.io/iRecordMacOS/screenshots/editor.png">
+  <meta property="og:image:width" content="1400">
+  <meta property="og:image:height" content="950">
+  <link rel="canonical" href="https://linimbus.github.io/iRecordMacOS/">
+  <link rel="icon" type="image/png" href="assets/appicon.png">
+  <link rel="apple-touch-icon" href="assets/appicon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="#top" aria-label="iRecord">
+        <img src="assets/appicon.png" alt="" width="34" height="34">
+        <span>iRecord</span>
+      </a>
+      <nav class="nav-links" aria-label="主导航">
+        <a href="#features">功能</a>
+        <a href="#interface">界面</a>
+        <a href="#download">下载</a>
+        <a href="https://github.com/linimbus/irecordmacos" target="_blank" rel="noreferrer">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero container">
+      <div class="hero-copy">
+        <p class="eyebrow">macOS 15+ · Universal · MIT</p>
+        <h1>录屏与截图，<br><span class="accent">一个工具就够。</span></h1>
+        <p class="lead">
+          iRecord 是一款轻量的 macOS 原生工具：录制屏幕、捕捉截图、滚动拼接，
+          并在内置编辑器中添加形状、文字、箭头、马赛克和编号。
+        </p>
+        <div class="actions">
+          <a class="button primary" href="https://github.com/linimbus/irecordmacos/releases/latest" target="_blank" rel="noreferrer">下载 iRecord</a>
+          <a class="button ghost" href="https://github.com/linimbus/irecordmacos" target="_blank" rel="noreferrer">查看源码</a>
+        </div>
+        <p class="meta">v1.2.3 · 免费开源 · 无第三方依赖</p>
+      </div>
+
+      <figure class="hero-shot">
+        <div class="window-bar" aria-hidden="true">
+          <span></span><span></span><span></span>
+          <em>截图编辑器</em>
+        </div>
+        <picture>
+          <source type="image/webp" srcset="assets/web/editor-700.webp?v=2 700w, assets/web/editor-1200.webp?v=2 1200w" sizes="(max-width: 980px) 100vw, 620px">
+          <img src="screenshots/editor.png?v=2" alt="iRecord 截图编辑器界面" width="1200" height="814" fetchpriority="high" decoding="async">
+        </picture>
+      </figure>
+    </section>
+
+    <section class="highlights container" aria-label="核心亮点">
+      <span>全屏 / 窗口 / 区域录制</span>
+      <span>系统音频 + 麦克风</span>
+      <span>滚动截屏与自动拼接</span>
+      <span>OCR 文字识别</span>
+      <span>无头 CLI</span>
+    </section>
+
+    <section id="features" class="section container">
+      <div class="section-head">
+        <p class="eyebrow">FEATURES</p>
+        <h2>为日常截图与录屏而设计</h2>
+        <p>所有处理都在本地完成，不依赖第三方库，不上传任何内容。</p>
+      </div>
+
+      <div class="features">
+        <article class="card">
+          <div class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/><circle cx="12" cy="10.5" r="2.4" class="fill"/></svg>
+          </div>
+          <h3>三种录制方式</h3>
+          <p>全屏、指定窗口或自定义区域。支持暂停/恢复、鼠标指针与点击高亮。</p>
+        </article>
+
+        <article class="card">
+          <div class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M7 8h5M7 12h10M7 16h7"/></svg>
+          </div>
+          <h3>音频与格式</h3>
+          <p>系统声音、麦克风或双音轨。输出 MP4、MOV、ProRes 与 GIF。</p>
+        </article>
+
+        <article class="card">
+          <div class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M4 7V5h2M18 5h2v2M20 17v2h-2M6 19H4v-2"/><path d="M8 9h8M8 13h8M8 17h5"/></svg>
+          </div>
+          <h3>截图与滚动截屏</h3>
+          <p>全屏、区域、窗口截图；选区松开鼠标即自动截图。滚动截屏自动拼接长页面。</p>
+        </article>
+
+        <article class="card">
+          <div class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M4 17l5-5 4 3 6-8"/><path d="M15 7h4v4"/><path d="M4 20h16"/></svg>
+          </div>
+          <h3>截图编辑器</h3>
+          <p>形状、箭头、文字、马赛克、任意形状、圆形编号；颜色、填充、字体与线宽均可调。</p>
+        </article>
+
+        <article class="card">
+          <div class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="4"/><path d="M7 9h3M7 13h6"/><circle cx="17" cy="12" r="2"/></svg>
+          </div>
+          <h3>毛玻璃控制栏</h3>
+          <p>截图与录屏入口合并在一栏；录制时自动显示独立的计时、音量、暂停/停止控制条。</p>
+        </article>
+
+        <article class="card">
+          <div class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M9 7V4h6v3M7 7h10v4a5 5 0 0 1-10 0V7z"/><path d="M12 16v4M9 20h6"/></svg>
+          </div>
+          <h3>全局快捷键</h3>
+          <p>录制、截图、区域、窗口、滚动截屏均可配置快捷键；无需辅助功能权限。</p>
+        </article>
+
+        <article class="card">
+          <div class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9S14.5 18.4 12 21c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg>
+          </div>
+          <h3>七种界面语言</h3>
+          <p>English、简体中文、日本語、한국어、Deutsch、Français、Español，切换立即生效。</p>
+        </article>
+
+        <article class="card">
+          <div class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M7 9l3 3-3 3M13 15h4"/></svg>
+          </div>
+          <h3>无头 CLI</h3>
+          <p><code>irecord</code> 支持同步录制、后台会话、目标枚举与 JSON 输出，适合自动化和 LLM 调用。</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="interface" class="section container">
+      <div class="section-head">
+        <p class="eyebrow">INTERFACE</p>
+        <h2>干净、原生、就手</h2>
+        <p>控制栏、编辑器和设置都保持系统原生质感。</p>
+      </div>
+
+      <div class="gallery">
+        <figure class="gallery-item wide">
+          <picture>
+            <source srcset="assets/web/screenshot-bar.webp?v=4" type="image/webp">
+            <img src="screenshots/screenshot-bar.png?v=4" alt="截图与录屏合并控制栏，以及录制时的独立控制条" width="1200" height="400" loading="lazy" decoding="async">
+          </picture>
+          <figcaption><strong>统一控制栏</strong><span>截图、录屏入口与录制 HUD</span></figcaption>
+        </figure>
+
+        <figure class="gallery-item">
+          <picture>
+            <source srcset="assets/web/settings.webp" type="image/webp">
+            <img src="screenshots/settings.png" alt="iRecord 设置界面" width="1000" height="841" loading="lazy" decoding="async">
+          </picture>
+          <figcaption><strong>设置</strong><span>外观、快捷键、语言与输出</span></figcaption>
+        </figure>
+
+        <figure class="gallery-item">
+          <picture>
+            <source srcset="assets/web/about.webp?v=3" type="image/webp">
+            <img src="screenshots/about.png?v=3" alt="iRecord 关于界面" width="1000" height="841" loading="lazy" decoding="async">
+          </picture>
+          <figcaption><strong>关于</strong><span>版本、说明与项目链接</span></figcaption>
+        </figure>
+
+        <figure class="gallery-item wide">
+          <picture>
+            <source srcset="assets/web/recording-border-full.webp?v=2" type="image/webp">
+            <img src="screenshots/recording-border-full.png?v=2" alt="全屏录制区域边框" width="1000" height="563" loading="lazy" decoding="async">
+          </picture>
+          <figcaption><strong>录制区域边框</strong><span>颜色可配置，仅显示在屏幕上</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="download" class="section container">
+      <div class="download-card">
+        <img src="assets/appicon.png" alt="" width="72" height="72">
+        <div>
+          <p class="eyebrow">DOWNLOAD</p>
+          <h2>准备好开始了吗？</h2>
+          <p>需要 macOS 15.0 或更高版本，支持 Apple Silicon 与 Intel。首次打开如遇 Gatekeeper 提示，请右键应用并选择“打开”。</p>
+        </div>
+        <div class="download-actions">
+          <a class="button primary" href="https://github.com/linimbus/irecordmacos/releases/latest" target="_blank" rel="noreferrer">下载最新版本</a>
+          <a class="button ghost" href="https://github.com/linimbus/irecordmacos" target="_blank" rel="noreferrer">GitHub 仓库</a>
+          <span class="meta">MIT License · v1.2.3</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>iRecord · A tiny native screen recorder for macOS.</span>
+      <span>Built with ScreenCaptureKit, AVFoundation, Vision &amp; SwiftUI.</span>
+    </div>
+  </footer>
+
+  <script src="site.js"></script>
+</body>
+</html>
